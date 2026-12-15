@@ -1,0 +1,10 @@
+.env.local
+node_modules
+.next
+ngrok.exe
+backups/
+.env
+.env.*
+.vercel
+*.log
+*.tsbuildinfo

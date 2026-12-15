@@ -1,0 +1,75 @@
+:root {
+  /* TN-CIMP brand palette, extracted from the web app's landing page */
+  --tncimp-cream: #fdf6ec;
+  --tncimp-orange: #e07a2c;
+  --tncimp-orange-dark: #c96a22;
+  --tncimp-green: #1f6b52;
+  --tncimp-green-dark: #185740;
+  --tncimp-text: #2b2b2b;
+  --tncimp-text-muted: #6b6b6b;
+  --tncimp-card-bg: #ffffff;
+  --tncimp-border: #ece3d4;
+
+  /* Wire our brand colors into Ionic's own color system, so all Ionic
+     components (buttons, headers, toolbars) pick them up automatically. */
+  --ion-color-primary: var(--tncimp-orange);
+  --ion-color-primary-rgb: 224, 122, 44;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: var(--tncimp-orange-dark);
+  --ion-color-primary-tint: #e58c4d;
+
+  --ion-color-secondary: var(--tncimp-green);
+  --ion-color-secondary-rgb: 31, 107, 82;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: var(--tncimp-green-dark);
+  --ion-color-secondary-tint: #397e64;
+
+  --ion-background-color: var(--tncimp-cream);
+  --ion-text-color: var(--tncimp-text);
+  --ion-toolbar-background: var(--tncimp-cream);
+
+  --tncimp-font: 'Segoe UI', system-ui, Roboto, sans-serif;
+  --tncimp-font: 'Segoe UI', system-ui, Roboto, sans-serif;
+--tncimp-heading-font: 'Baloo 2', 'Segoe UI', system-ui, sans-serif;
+  font-family: var(--tncimp-font);
+}
+
+body {
+  margin: 0;
+  background: var(--tncimp-cream);
+}
+
+/* Give every button pill-shaped rounded corners, matching the brand's buttons */
+ion-button {
+  --border-radius: 999px;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0.2px;
+}
+
+/* Reusable card style for the home screen and any future card-based content */
+.tncimp-card {
+  background: var(--tncimp-card-bg);
+  border: 1px solid var(--tncimp-border);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+/* Reusable gradient, matching the logo/banner gradient in the web app */
+.tncimp-gradient {
+  background: linear-gradient(135deg, var(--tncimp-orange), var(--tncimp-green));
+}
+
+/* Rounds outline-style Ionic inputs using Ionic's own CSS variable (more reliable than ::part) */
+ion-input, ion-textarea, ion-select {
+  --border-radius: 14px;
+  --background: #ffffff;
+}
+
+/* Apply the rounded display font to all headings consistently across the app */
+h1, h2, h3, ion-title {
+  font-family: var(--tncimp-heading-font);
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TN-CIMP</string>
+    <string name="title_activity_main">TN-CIMP</string>
+    <string name="package_name">com.tncimp.mobile</string>
+    <string name="custom_url_scheme">com.tncimp.mobile</string>
+</resources>
