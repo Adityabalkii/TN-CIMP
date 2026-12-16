@@ -61,4 +61,4 @@ All data in this project is synthetic. No real citizen data is included.
 
 ## Notes
 
-This is a proof of concept. Constituencies are limited to the Theni pilot, and some access policies are simplified for demonstration.
+This is a proof of concept. Constituencies are limited, and some access policies are simplified for demonstration.
